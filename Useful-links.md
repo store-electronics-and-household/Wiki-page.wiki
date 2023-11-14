@@ -10,6 +10,9 @@
 
 🔶 Протип в Фигме: https://www.figma.com/file/QxEKJrM2D3uur4M09DApUF/%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD?type=design&node-id=95%3A52&mode=design&t=BKx56seMZTL9Z45t-1
 
+🔶 Стиль сайта:
+![bento](https://github.com/store-electronics-and-household/Wiki-page/assets/148575034/1b27ad46-cc59-4793-a8c3-d164503ae51f)
+
 # ТЕХНИЧЕСКАЯ ДОКУМЕНТАЦИЯ
 
 🔶 ER-диаграмма:
