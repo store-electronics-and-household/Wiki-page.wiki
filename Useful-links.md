@@ -10,9 +10,6 @@
 
 🔶 Протип в Фигме: https://www.figma.com/file/QxEKJrM2D3uur4M09DApUF/%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD?type=design&node-id=95%3A52&mode=design&t=BKx56seMZTL9Z45t-1
 
-🔶 Описание макета регистрации
-
-[Документ Microsoft Word.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13360661/Microsoft.Word.docx)
 
 🔶 Стиль сайта:
 ![bento](https://github.com/store-electronics-and-household/Wiki-page/assets/148575034/1b27ad46-cc59-4793-a8c3-d164503ae51f)
@@ -22,8 +19,13 @@
 🔶 ER-диаграмма:
 ![Проект_Интернет_магазин_ER_диаграмма_drawio_1](https://github.com/store-electronics-and-household/Wiki-page/assets/148575034/b9c9398a-855c-43c8-900c-51c8a460364f)
 
-🔶 Требования к пользовательскому интерфейсу фича "Регистрация:
+🔶 Требования к пользовательскому интерфейсу фичи: "Регистрация":
 
+[Документ Microsoft Word.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13360661/Microsoft.Word.docx)
+
+🔶 Требования к пользовательскому интерфейсу фичей: "Авторизация", "Восстановление пароля":
+
+[Требования_к_пользовательскому_интерфейсу_Авторизации (2).docx](https://github.com/store-electronics-and-household/Wiki-page/files/13362848/_._._._.2.docx)
 
 🔶 Требования к разработке:
 [Требования к разработке.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13356100/default.docx)
