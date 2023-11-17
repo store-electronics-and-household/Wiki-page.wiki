@@ -30,3 +30,7 @@
 🔶 Требования к разработке:
 [Требования к разработке.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13356100/default.docx)
 
+🔶 Словарь данных
+[Словарь данных v.0.1 2.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13393456/v.0.1.2.docx)
+
+🔶 
