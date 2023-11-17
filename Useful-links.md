@@ -28,6 +28,7 @@
 [Требования_к_пользовательскому_интерфейсу_Авторизации (2).docx](https://github.com/store-electronics-and-household/Wiki-page/files/13362848/_._._._.2.docx)
 
 🔶 Требования к разработке:
+
 [Требования к разработке.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13356100/default.docx)
 
 [Требования к разработке v0.2.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13393665/v0.2.docx)
