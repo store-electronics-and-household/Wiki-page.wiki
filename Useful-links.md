@@ -27,6 +27,10 @@
 
 [Требования_к_пользовательскому_интерфейсу_Авторизации (2).docx](https://github.com/store-electronics-and-household/Wiki-page/files/13362848/_._._._.2.docx)
 
+🔶 Требования к пользовательскому интерфейсу: "Главного экрана"
+
+[Требования_к_пользовательскому_интерфейсу_главного_экрана (2).docx](https://github.com/store-electronics-and-household/Wiki-page/files/13401184/_._._._._.2.docx)
+
 🔶 Требования к разработке:
 
 [Требования к разработке.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13356100/default.docx)
