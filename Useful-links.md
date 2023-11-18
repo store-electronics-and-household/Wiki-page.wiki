@@ -31,11 +31,11 @@
 
 [Требования_к_пользовательскому_интерфейсу_главного_экрана (2).docx](https://github.com/store-electronics-and-household/Wiki-page/files/13401184/_._._._._.2.docx)
 
-🔶 Требования к разработке:
+🔶 Требования к разработке фичей: "Авторизация/регистрация", "Восстановление пароля":
 
-[Требования к разработке.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13356100/default.docx)
+1. 0 [Требования к разработке.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13356100/default.docx)
 
-[Требования к разработке v0.2.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13393665/v0.2.docx)
+2. 0 [Требования к разработке v0.2.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13393665/v0.2.docx)
 
 🔶 Словарь данных
 [Словарь данных v.0.1 2.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13393456/v.0.1.2.docx)
