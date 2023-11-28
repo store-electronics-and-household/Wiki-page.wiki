@@ -37,11 +37,14 @@
 
 [Требования_к_пользовательскому_интерфейсу_Личный_кабинет_v_0_1_.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13490878/_._._._._._v_0_1_.docx)
 
-🔶 Требования к разработке фичей: "Авторизация/регистрация", "Восстановление пароля":
+🔶 Требования к разработке фичей: 
 
 1. 0 [Требования к разработке.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13356100/default.docx)
 
 2. 0 [Требования к разработке v0.2.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13393665/v0.2.docx)
+
+3. 0 [Требования к разработке v0.4.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13490890/v0.4.docx)
+
 
 🔶 Словарь данных
 [Словарь данных v.0.1 2.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13393456/v.0.1.2.docx)
