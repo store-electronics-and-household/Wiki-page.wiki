@@ -43,7 +43,9 @@
 
 2. 0 [Требования к разработке v0.2.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13393665/v0.2.docx)
 
-3. 0 [Требования к разработке v0.4.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13490890/v0.4.docx)
+3. 0 
+
+4. 0 [Требования к разработке v0.4.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13490890/v0.4.docx)
 
 
 🔶 Словарь данных
