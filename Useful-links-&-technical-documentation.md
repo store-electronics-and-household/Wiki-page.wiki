@@ -47,7 +47,8 @@
 
 4. 0 [Требования к разработке v0.4.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13490890/v0.4.docx)
 
-
 🔶 Словарь данных
 [Словарь данных v.0.1 2.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13393456/v.0.1.2.docx)
 
+🔶 Архитектура Backend:
+https://github.com/store-electronics-and-household/store-backend/tree/architecture
