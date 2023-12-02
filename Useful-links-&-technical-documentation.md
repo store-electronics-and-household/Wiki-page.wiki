@@ -56,3 +56,7 @@
 
 🔶 Архитектура Backend:
 https://github.com/store-electronics-and-household/store-backend/tree/architecture
+
+🔶 Эндпоинты по категории:
+
+[Эндпоинты по категориям.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13536819/default.docx)
