@@ -19,6 +19,10 @@
 🔶 ER-диаграмма:
 ![Проект_Интернет_магазин_ER_диаграмма_drawio_1](https://github.com/store-electronics-and-household/Wiki-page/assets/148575034/b9c9398a-855c-43c8-900c-51c8a460364f)
 
+🔶 Требования к пользовательскому интерфейсу ОБЩИЕ:
+
+[Требования_к_пользовательскому_интерфейсу_Общие_v_0_3.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13536816/_._._._._v_0_3.docx)
+
 🔶 Требования к пользовательскому интерфейсу фичи: "Регистрация":
 
 [Документ Microsoft Word.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13360661/Microsoft.Word.docx)
