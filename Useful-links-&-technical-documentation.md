@@ -23,6 +23,8 @@
 
 [Требования_к_пользовательскому_интерфейсу_Общие_v_0_3.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13536816/_._._._._v_0_3.docx)
 
+[Требования_к_пользовательскому_интерфейсу_Общие_v_0_4.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13589635/_._._._._v_0_4.docx)
+
 🔶 Требования к пользовательскому интерфейсу фичи: "Регистрация":
 
 [Документ Microsoft Word.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13360661/Microsoft.Word.docx)
@@ -50,6 +52,11 @@
 3. 0 [Требования к разработке v0.3.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13504780/v0.3.docx)
 
 4. 0 [Требования к разработке v0.4.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13490890/v0.4.docx)
+
+5.0
+
+6.0 [Требования к разработке v0.6.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13589639/v0.6.docx)
+
 
 🔶 Словарь данных
 [Словарь данных v.0.1 2.docx](https://github.com/store-electronics-and-household/Wiki-page/files/13393456/v.0.1.2.docx)
